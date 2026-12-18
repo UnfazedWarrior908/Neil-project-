@@ -1,0 +1,8 @@
+{
+  "name": "Northline Plumbing",
+  "description": "Licensed residential and commercial plumbing repairs, leak detection, drain cleaning, water heaters, and 24/7 emergency call-outs with fixed written quotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

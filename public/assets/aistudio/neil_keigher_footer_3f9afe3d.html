@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neil Keigher - Plumbing &amp; Heating Ltd. — Footer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-footer: #F6F4EF;
+      --bg-card: #FFFFFF;
+      --bg-emergency: #FDF4F0;
+      --border-subtle: #E4DFD4;
+      --border-strong: #CFC8B8;
+      --border-emergency: #EDCBB9;
+      --ink-primary: #1B1A18;
+      --ink-secondary: #534F47;
+      --ink-muted: #757065;
+      --accent-copper: #C2592B;
+      --accent-copper-hover: #A6481F;
+      --accent-whatsapp: #1B6B46;
+      --accent-whatsapp-hover: #145336;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      background-color: var(--bg-footer);
+      color: var(--ink-primary);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .nk-footer {
+      position: relative;
+      background-color: var(--bg-footer);
+      border-top: 4px solid var(--accent-copper);
+      color: var(--ink-primary);
+    }
+
+    .nk-footer__container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 44px 20px 28px;
+    }
+
+    @media (min-width: 768px) {
+      .nk-footer__container {
+        padding: 56px 32px 32px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .nk-footer__container {
+        padding: 64px 40px 36px;
+      }
+    }
+
+    /* Main Grid */
+    .nk-footer__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+
+    @media (min-width: 640px) {
+      .nk-footer__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 32px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .nk-footer__grid {
+        grid-template-columns: 1.35fr 0.7fr 1fr 1.05fr;
+        gap: 40px;
+        align-items: start;
+      }
+    }
+
+    /* Brand Column */
+    .nk-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .nk-brand__header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .nk-brand__mark {
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(27, 26, 24, 0.04);
+    }
+
+    .nk-brand__name {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+      color: var(--ink-primary);
+    }
+
+    .nk-brand__desc {
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      max-width: 38ch;
+    }
+
+    .nk-service-area {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
+
+    .nk-service-area__icon {
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--accent-copper);
+    }
+
+    .nk-service-area__label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+
+    .nk-service-area__text {
+      font-size: 13.5px;
+      font-weight: 500;
+      line-height: 1.45;
+      color: var(--ink-primary);
+    }
+
+    /* Section Headings */
+    .nk-col__title {
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--ink-muted);
+      margin-bottom: 16px;
+    }
+
+    /* Navigation Links */
+    .nk-nav__list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px 16px;
+    }
+
+    @media (min-width: 1024px) {
+      .nk-nav__list {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+    }
+
+    .nk-nav__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 36px;
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      transition: color 0.18s ease, transform 0.18s ease;
+    }
+
+    .nk-nav__link::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background-color: var(--border-strong);
+      transition: background-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .nk-nav__link:hover,
+    .nk-nav__link:focus-visible {
+      color: var(--accent-copper);
+      outline: none;
+    }
+
+    .nk-nav__link:hover::before,
+    .nk-nav__link:focus-visible::before {
+      background-color: var(--accent-copper);
+      transform: scale(1.25);
+    }
+
+    /* Contact & Location */
+    .nk-contact {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .nk-phone-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .nk-phone__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-primary);
+      text-decoration: none;
+      transition: color 0.18s ease;
+    }
+
+    .nk-phone__link svg {
+      color: var(--accent-copper);
+      flex-shrink: 0;
+    }
+
+    .nk-phone__link:hover,
+    .nk-phone__link:focus-visible {
+      color: var(--accent-copper);
+      outline: none;
+    }
+
+    .nk-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: var(--radius-md);
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+    }
+
+    .nk-btn:active {
+      transform: translateY(1px);
+    }
+
+    .nk-btn--whatsapp {
+      background-color: var(--accent-whatsapp);
+      color: #FFFFFF;
+      border: 1px solid transparent;
+      width: 100%;
+      box-shadow: 0 2px 6px rgba(27, 107, 70, 0.16);
+    }
+
+    .nk-btn--whatsapp:hover,
+    .nk-btn--whatsapp:focus-visible {
+      background-color: var(--accent-whatsapp-hover);
+      outline: 2px solid var(--accent-whatsapp);
+      outline-offset: 2px;
+    }
+
+    @media (min-width: 640px) {
+      .nk-btn--whatsapp {
+        width: fit-content;
+      }
+    }
+
+    .nk-address-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .nk-address__text {
+      font-style: normal;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+    }
+
+    .nk-btn--maps {
+      background-color: var(--bg-card);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-strong);
+      width: 100%;
+    }
+
+    .nk-btn--maps svg {
+      color: var(--accent-copper);
+    }
+
+    .nk-btn--maps:hover,
+    .nk-btn--maps:focus-visible {
+      border-color: var(--accent-copper);
+      color: var(--accent-copper);
+      box-shadow: 0 2px 8px rgba(27, 26, 24, 0.06);
+      outline: none;
+    }
+
+    @media (min-width: 640px) {
+      .nk-btn--maps {
+        width: fit-content;
+      }
+    }
+
+    /* Business Hours Card */
+    .nk-hours-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: 0 2px 10px rgba(27, 26, 24, 0.03);
+    }
+
+    .nk-hours__list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .nk-hours__row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      font-size: 13.5px;
+      line-height: 1.4;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border-subtle);
+    }
+
+    .nk-hours__row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .nk-hours__day {
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    .nk-hours__time {
+      color: var(--ink-primary);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+
+    .nk-hours__emergency {
+      margin-top: 14px;
+      padding: 11px 13px;
+      background-color: var(--bg-emergency);
+      border: 1px solid var(--border-emergency);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .nk-hours__emergency-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent-copper-hover);
+    }
+
+    .nk-pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--accent-copper);
+      box-shadow: 0 0 0 3px rgba(194, 89, 43, 0.2);
+      flex-shrink: 0;
+    }
+
+    .nk-hours__emergency-time {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-copper-hover);
+    }
+
+    /* Bottom Copyright Bar */
+    .nk-footer__bottom {
+      margin-top: 40px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .nk-footer__copyright {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+  </style>
+</head>
+<body>
+  <footer class="nk-footer" aria-label="Site footer">
+    <div class="nk-footer__container">
+      <div class="nk-footer__grid">
+
+        <!-- Brand & Service Area -->
+        <div class="nk-brand">
+          <div class="nk-brand__header">
+            <div class="nk-brand__mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2.5C12 2.5 7 8.2 7 13C7 15.7614 9.23858 18 12 18C14.7614 18 17 15.7614 17 13C17 8.2 12 2.5 12 2.5Z" stroke="#C2592B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 18V21.5M8.5 21.5H15.5" stroke="#1B1A18" stroke-width="2" stroke-linecap="round"/>
+                <path d="M12 10.5C12 10.5 10.2 12.4 10.2 13.8C10.2 14.7941 11.0059 15.6 12 15.6C12.9941 15.6 13.8 14.7941 13.8 13.8C13.8 12.4 12 10.5 12 10.5Z" fill="#C2592B"/>
+              </svg>
+            </div>
+            <h2 class="nk-brand__name">Neil Keigher - Plumbing &amp; Heating Ltd.</h2>
+          </div>
+
+          <p class="nk-brand__desc">
+            Specialists in all aspects of domestic gas &amp; renewables including installation, service &amp; repair. Heating &amp; Plumbing. Boiler breakdown covering Manchester, Oldham, Saddleworth &amp; Tameside.
+          </p>
+
+          <div class="nk-service-area">
+            <svg class="nk-service-area__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <div>
+              <span class="nk-service-area__label">Service Area</span>
+              <p class="nk-service-area__text">Manchester, Oldham, Saddleworth, Tameside &amp; Mossley</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav aria-label="Footer navigation">
+          <h3 class="nk-col__title">Navigation</h3>
+          <ul class="nk-nav__list">
+            <li><a class="nk-nav__link" href="#home">Home</a></li>
+            <li><a class="nk-nav__link" href="#services">Services</a></li>
+            <li><a class="nk-nav__link" href="#our-process">Our Process</a></li>
+            <li><a class="nk-nav__link" href="#about-us">About Us</a></li>
+            <li><a class="nk-nav__link" href="#get-a-quote">Get a Quote</a></li>
+            <li><a class="nk-nav__link" href="#contact-us">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact & Location -->
+        <div class="nk-contact">
+          <div>
+            <h3 class="nk-col__title">Contact &amp; Location</h3>
+            <div class="nk-phone-block">
+              <a class="nk-phone__link" href="tel:+447809503525" aria-label="Call +44 7809 503525">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>+44 7809 503525</span>
+              </a>
+
+              <a class="nk-btn nk-btn--whatsapp" href="https://wa.me/447809503525" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 2C6.508 2 2.031 6.477 2.031 12C2.031 13.763 2.492 15.485 3.368 17.002L2 22L7.125 20.656C8.597 21.456 10.285 21.999 12.031 21.999C17.554 21.999 22.031 17.522 22.031 12C22.031 6.477 17.554 2 12.031 2ZM17.849 16.124C17.606 16.809 16.432 17.434 15.887 17.516C15.388 17.59 14.742 17.621 14.041 17.398C13.61 17.261 13.058 17.079 12.357 16.776C9.392 15.495 7.456 12.507 7.308 12.31C7.16 12.113 6.103 10.708 6.103 9.254C6.103 7.8 6.865 7.086 7.136 6.79C7.407 6.494 7.727 6.42 7.924 6.42C8.121 6.42 8.318 6.422 8.49 6.431C8.672 6.44 8.916 6.362 9.157 6.942C9.403 7.534 9.994 8.988 10.068 9.136C10.142 9.284 10.191 9.456 10.093 9.653C9.994 9.85 9.945 9.973 9.797 10.146C9.649 10.318 9.486 10.531 9.353 10.664C9.205 10.812 9.051 10.972 9.223 11.268C9.395 11.564 9.989 12.533 10.868 13.317C11.997 14.324 12.95 14.636 13.246 14.784C13.542 14.932 13.714 14.907 13.887 14.71C14.059 14.513 14.626 13.847 14.823 13.551C15.02 13.255 15.217 13.304 15.488 13.403C15.759 13.502 17.213 14.217 17.509 14.365C17.805 14.513 18.002 14.587 18.076 14.71C18.15 14.833 18.15 15.439 17.849 16.124Z"/>
+                </svg>
+                <span>Message on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="nk-address-block">
+            <address class="nk-address__text">
+              5 Market St, Mossley, Ashton-under-Lyne OL5 0ES, United Kingdom
+            </address>
+            <a class="nk-btn nk-btn--maps" href="https://maps.google.com/?q=5+Market+St,+Mossley,+Ashton-under-Lyne+OL5+0ES,+United+Kingdom" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>View on Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Business Hours -->
+        <div>
+          <h3 class="nk-col__title">Business Hours</h3>
+          <div class="nk-hours-card">
+            <div class="nk-hours__list">
+              <div class="nk-hours__row">
+                <span class="nk-hours__day">Monday to Friday</span>
+                <span class="nk-hours__time">7:00 am – 6:00 pm</span>
+              </div>
+              <div class="nk-hours__row">
+                <span class="nk-hours__day">Saturday</span>
+                <span class="nk-hours__time">8:00 am – 4:00 pm</span>
+              </div>
+              <div class="nk-hours__row">
+                <span class="nk-hours__day">Sunday</span>
+                <span class="nk-hours__time">Emergencies only</span>
+              </div>
+            </div>
+
+            <div class="nk-hours__emergency">
+              <span class="nk-hours__emergency-label">
+                <span class="nk-pulse-dot" aria-hidden="true"></span>
+                Emergency line
+              </span>
+              <span class="nk-hours__emergency-time">24 hours</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="nk-footer__bottom">
+        <p class="nk-footer__copyright">
+          &copy; 2026 Neil Keigher - Plumbing &amp; Heating Ltd. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

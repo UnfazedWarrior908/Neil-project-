@@ -1,0 +1,325 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Northline Plumbing</title>
+<meta name="claude:search" content="Mobile-first multi-page website template for a plumbing business. Home page has a full-bleed photo of a smiling plumber with the description at the lower left; separate Services and Contact us pages are reached from the top menu. Navy and copper palette with pill-shaped buttons. Swap in a real name, phone number and details.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: solid top menu, then a tall photo hero with copy pinned lower-left. Home, Services and Contact are separate pages switched by the URL hash. Navy ground, one copper accent. Single committed look. */
+:root{
+  --navy:#0D1A28; --navy-2:#162B40; --paper:#F2F5F6; --ink:#10202E; --copper:#D9743F;
+  --muted:#5B6B79; --line:#D3DADF; --on-navy:#E8EEF2; --on-navy-muted:#9FB1BF;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--navy);color:var(--ink);font:400 16px/1.55 var(--body);-webkit-font-smoothing:antialiased;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:.005em}
+.eyebrow{font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--copper);margin:0 0 14px}
+
+/* Top menu */
+.top{background:var(--navy);color:var(--on-navy);padding-block:14px 10px}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px}
+.brand{font:700 22px/1 var(--display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.brand b{color:var(--copper);font-weight:700}
+nav.menu{display:flex;gap:6px;width:100%}
+nav.menu a{flex:1 1 0;text-align:center;text-decoration:none;font:500 14px/1 var(--body);padding:12px 10px;border-radius:999px;border:1px solid rgba(232,238,242,.22);color:var(--on-navy)}
+nav.menu a[aria-current="page"]{background:var(--on-navy);color:var(--navy);border-color:var(--on-navy);font-weight:600}
+.top .tel{display:none;text-decoration:none;font-weight:600;font-size:14px}
+
+/* Buttons: pills */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;font:600 15px/1 var(--body);text-decoration:none;border:1.5px solid var(--copper);border-radius:999px;cursor:pointer}
+.btn-primary{background:var(--copper);color:var(--navy)}
+.btn-ghost{color:var(--on-navy);border-color:rgba(232,238,242,.5);background:rgba(13,26,40,.35)}
+.btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+/* Hero with photo */
+.hero{background:var(--navy);color:var(--on-navy);display:grid;position:relative;overflow:hidden}
+.hero-media{grid-area:1/1;position:relative;min-height:100%;background:#BDB8B0}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
+.hero-media::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(to bottom,var(--navy) 0,rgba(13,26,40,0) 14%),
+  linear-gradient(to bottom,rgba(13,26,40,0) 38%,rgba(13,26,40,.78) 64%,var(--navy) 94%),
+  linear-gradient(to right,rgba(13,26,40,.55) 0,rgba(13,26,40,0) 55%)}
+.hero-copy{grid-area:1/1;position:relative;z-index:1;margin-top:min(78vw,420px);padding-bottom:30px;align-self:end;width:100%}
+.hero h1{font-size:clamp(40px,11.5vw,60px);max-width:12ch;text-shadow:0 1px 18px rgba(13,26,40,.5)}
+.hero p.lead{margin:12px 0 0;max-width:34ch;color:var(--on-navy);font-size:16px}
+
+.strip{background:var(--navy);color:var(--on-navy-muted);font-size:13px;padding-block:0 26px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;padding:16px 0 0;border-top:1px solid rgba(232,238,242,.18);list-style:none}
+.facts li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--copper);margin-right:8px;vertical-align:middle}
+
+/* Sections */
+.band{background:var(--paper);padding-block:56px}
+.band.alt{background:#fff}
+.band h2{font-size:clamp(34px,9vw,48px);margin-bottom:8px}
+.intro{color:var(--muted);max-width:52ch;margin:10px 0 0}
+.pagehead{background:var(--navy);color:var(--on-navy);padding-block:36px 44px}
+.pagehead h1{font-size:clamp(42px,12vw,64px)}
+.pagehead p{margin:12px 0 0;max-width:46ch;color:var(--on-navy-muted)}
+.services{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.services li{display:grid;grid-template-columns:1fr;gap:4px;padding:20px 0;border-bottom:1px solid var(--line)}
+.services h3{font-size:26px}
+.services p{margin:0;color:var(--muted);max-width:56ch}
+.names{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:1fr;border-top:2px solid var(--ink)}
+.names li{padding:14px 0;border-bottom:1px solid var(--line);font:700 22px/1.1 var(--display);letter-spacing:.01em}
+.more{margin-top:26px}
+.btn-dark{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.steps{list-style:none;counter-reset:s;margin:32px 0 0;padding:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 28px 52px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--on-navy);font:700 18px/1 var(--display)}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:16px;top:38px;bottom:4px;width:2px;background:var(--line)}
+.steps h3{font-size:24px;margin-bottom:4px}
+.steps p{margin:0;color:var(--muted);max-width:50ch}
+.why{display:grid;gap:28px;margin-top:32px}
+.why h3{font-size:24px;margin-bottom:6px;padding-top:14px;border-top:2px solid var(--copper)}
+.why p{margin:0;color:var(--muted)}
+.two{display:grid;gap:40px}
+.two h2{margin-bottom:18px}
+.areas{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.areas li{padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:12px 0;border-bottom:1px solid var(--line);font-weight:400}
+th{font-weight:500}
+td{text-align:right;font-variant-numeric:tabular-nums}
+td.em{color:var(--copper);font-weight:600}
+.note{margin:14px 0 0;color:var(--muted);font-size:14px}
+.details{margin:0;display:grid}
+.details div{padding:18px 0;border-bottom:1px solid var(--line)}
+.details dt{font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.details dd{margin:0;font-size:20px;font-weight:500;user-select:all;overflow-wrap:anywhere}
+.callout{background:var(--navy);color:var(--on-navy);padding-block:48px}
+.callout h2{font-size:clamp(32px,9vw,44px);max-width:16ch}
+.callout .cta{margin-top:20px}
+
+footer{background:#08121D;color:var(--on-navy-muted);font-size:13px;padding-block:22px 110px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+footer nav{display:flex;gap:16px}
+footer a{text-decoration:none}
+
+/* Sticky call bar (phones) */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:10px;background:rgba(13,26,40,.96);border-top:1px solid rgba(232,238,242,.15);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.callbar .btn{flex:1;min-height:50px}
+
+@media (min-width:700px){
+  .services li{grid-template-columns:280px 1fr;gap:28px;align-items:baseline}
+  .names{grid-template-columns:1fr 1fr;column-gap:48px}
+  .why{grid-template-columns:repeat(2,1fr);gap:36px}
+  .two{grid-template-columns:1fr 1fr;gap:64px}
+  nav.menu{width:auto}
+  nav.menu a{flex:none;padding:11px 20px}
+}
+@media (min-width:900px){
+  .top .wrap{flex-wrap:nowrap}
+  .top .tel{display:block;margin-left:auto}
+  .hero{grid-template-columns:1fr 1fr;min-height:620px}
+  .hero-media{grid-area:1/2;min-height:620px}
+  .hero-media img{object-position:50% 10%}
+  .hero-media::after{background:
+    linear-gradient(to bottom,var(--navy) 0,rgba(13,26,40,0) 10%),
+    linear-gradient(to top,var(--navy) 0,rgba(13,26,40,0) 14%),
+    linear-gradient(to right,var(--navy) 0,rgba(13,26,40,0) 40%)}
+  .hero-copy{grid-area:1/1;margin-top:0;align-self:end;padding-bottom:64px;padding-left:max(20px,calc((100vw - 1080px)/2));padding-right:32px}
+  .callbar{display:none}
+  footer{padding-block:22px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home">Northline <b>Plumbing</b></a>
+    <a class="tel" href="tel:+10000000000">+1 000 000 0000</a>
+    <nav class="menu" aria-label="Main">
+      <a href="#home" data-link="home">Home</a>
+      <a href="#services" data-link="services">Services</a>
+      <a href="#contact" data-link="contact">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HOME -->
+  <div data-page="home">
+    <section class="hero">
+      <div class="hero-media">
+        <img src="plumber.jpg" alt="Smiling plumber in navy work gear holding a pipe wrench and tablet" width="864" height="1152">
+      </div>
+      <div class="hero-copy wrap">
+        <p class="eyebrow">Licensed and insured</p>
+        <h1>Plumbing done right the first time.</h1>
+        <p class="lead">Repairs, installations and emergency call-outs for homes and small businesses. One fixed quote before we start, and we clean up when we leave.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="tel:+10000000000">Call now</a>
+          <a class="btn btn-ghost" href="#contact">Get a quote</a>
+        </div>
+      </div>
+    </section>
+    <div class="strip"><div class="wrap"><ul class="facts">
+      <li>24/7 emergency line</li><li>Fixed quotes</li><li>12-month workmanship warranty</li>
+    </ul></div></div>
+
+    <section class="band">
+      <div class="wrap">
+        <p class="eyebrow">Services</p>
+        <h2>What we fix and fit</h2>
+        <p class="intro">From a dripping tap to a full re-pipe. If it carries water or takes it away, we work on it.</p>
+        <ul class="names">
+          <li>Emergency plumbing</li><li>Leak detection and repair</li><li>Drain cleaning</li><li>Water heaters</li>
+          <li>Bathrooms and kitchens</li><li>Pipe repair and re-piping</li><li>Taps and fixtures</li><li>Commercial maintenance</li>
+        </ul>
+        <div class="more"><a class="btn btn-dark" href="#services">See all services</a></div>
+      </div>
+    </section>
+
+    <section class="band alt">
+      <div class="wrap">
+        <p class="eyebrow">How a job runs</p>
+        <h2>Three steps, no surprises</h2>
+        <ol class="steps">
+          <li><h3>You call or message</h3><p>Tell us what is wrong. We book the earliest slot, or send someone now if it is an emergency.</p></li>
+          <li><h3>We quote on site</h3><p>The plumber inspects the problem and gives a fixed price in writing. Work starts only when you agree.</p></li>
+          <li><h3>We fix it and clean up</h3><p>The job is finished, tested and tidied. The work carries a 12-month warranty.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <p class="eyebrow">Why Northline</p>
+        <h2>Small team, clear standards</h2>
+        <div class="why">
+          <div><h3>Licensed and insured</h3><p>Every plumber holds a current license, and every job is covered by liability insurance.</p></div>
+          <div><h3>On time, or we call ahead</h3><p>You get an arrival window by message, and a call if we are running late.</p></div>
+          <div><h3>Fixed, written prices</h3><p>The quote you approve is the price you pay. No hourly surprises.</p></div>
+          <div><h3>Clean work</h3><p>Shoe covers, floor protection and a tidy site when we leave.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="callout">
+      <div class="wrap">
+        <h2>Something leaking right now?</h2>
+        <div class="cta">
+          <a class="btn btn-primary" href="tel:+10000000000">Call now</a>
+          <a class="btn btn-ghost" href="#contact">Contact us</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- SERVICES -->
+  <div data-page="services" hidden>
+    <section class="pagehead">
+      <div class="wrap">
+        <p class="eyebrow">Services</p>
+        <h1>What we fix and fit</h1>
+        <p>From a dripping tap to a full re-pipe. If it carries water or takes it away, we work on it.</p>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap">
+        <ul class="services">
+          <li><h3>Emergency plumbing</h3><p>Burst pipes, overflowing toilets and no water. We answer day and night and shut off the damage first.</p></li>
+          <li><h3>Leak detection and repair</h3><p>Hidden leaks traced with moisture and acoustic equipment, then repaired with the least possible opening of walls and floors.</p></li>
+          <li><h3>Drain cleaning</h3><p>Blocked sinks, showers and main lines cleared with augers and jetting, with a camera check when the cause is unclear.</p></li>
+          <li><h3>Water heaters</h3><p>Repair, replacement and installation of tank, tankless and electric units, sized to your household.</p></li>
+          <li><h3>Bathrooms and kitchens</h3><p>Supply and fit of basins, toilets, showers, baths, sinks and dishwasher connections.</p></li>
+          <li><h3>Pipe repair and re-piping</h3><p>Copper, PEX and PVC work from a single joint to a whole-house replacement.</p></li>
+          <li><h3>Taps and fixtures</h3><p>Worn taps, valves and cisterns replaced, plus pressure and flow problems diagnosed.</p></li>
+          <li><h3>Commercial maintenance</h3><p>Scheduled inspections and call-outs for shops, offices and rental properties.</p></li>
+        </ul>
+      </div>
+    </section>
+    <section class="callout">
+      <div class="wrap">
+        <h2>Need one of these done?</h2>
+        <div class="cta">
+          <a class="btn btn-primary" href="tel:+10000000000">Call now</a>
+          <a class="btn btn-ghost" href="#contact">Get a quote</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- CONTACT -->
+  <div data-page="contact" hidden>
+    <section class="pagehead">
+      <div class="wrap">
+        <p class="eyebrow">Contact us</p>
+        <h1>Tell us what is leaking</h1>
+        <p>Call for emergencies. For everything else, message us and we reply the same day.</p>
+        <div class="cta"><a class="btn btn-primary" href="tel:+10000000000">Call now</a></div>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap two">
+        <div>
+          <h2>Get in touch</h2>
+          <dl class="details">
+            <div><dt>Phone</dt><dd>+1 000 000 0000</dd></div>
+            <div><dt>WhatsApp</dt><dd>+1 000 000 0000</dd></div>
+            <div><dt>Email</dt><dd>hello@northlineplumbing.example</dd></div>
+            <div><dt>Workshop</dt><dd>12 Example Street, Your City</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h2>Opening hours</h2>
+          <table>
+            <tr><th>Monday to Friday</th><td>7:00 am – 6:00 pm</td></tr>
+            <tr><th>Saturday</th><td>8:00 am – 4:00 pm</td></tr>
+            <tr><th>Sunday</th><td>Emergencies only</td></tr>
+            <tr><th>Emergency line</th><td class="em">24 hours</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section class="band alt">
+      <div class="wrap">
+        <h2>Where we work</h2>
+        <p class="intro" style="margin-bottom:20px">Not listed? Call us, we often travel further for larger jobs.</p>
+        <ul class="areas">
+          <li>Central</li><li>North Side</li><li>Riverside</li><li>Old Town</li><li>East Park</li><li>West End</li><li>Airport Road</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Northline Plumbing. Licence no. 000000.</span>
+    <nav aria-label="Footer"><a href="#home">Home</a><a href="#services">Services</a><a href="#contact">Contact us</a></nav>
+  </div>
+</footer>
+
+<nav class="callbar" aria-label="Quick contact">
+  <a class="btn btn-primary" href="tel:+10000000000">Call now</a>
+  <a class="btn btn-ghost" href="#contact">Get a quote</a>
+</nav>
+
+<script>
+(function(){
+  var pages=['home','services','contact'];
+  function show(){
+    var h=(location.hash||'').replace('#','');
+    if(pages.indexOf(h)<0)h='home';
+    pages.forEach(function(p){
+      var el=document.querySelector('[data-page="'+p+'"]');
+      if(el)el.hidden=(p!==h);
+    });
+    document.querySelectorAll('nav.menu a').forEach(function(a){
+      if(a.getAttribute('data-link')===h)a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    });
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show);
+  show();
+})();
+</script>
+
+</body></html>
